@@ -4,4 +4,4 @@ Welcome to AirPlane&Pilot! Let's face it, owing an aircraft is expensive, and fl
 
 ## [Database Schema]
 
-Schema of the PostgresQL database
+Schema of the PostgresSQL database.

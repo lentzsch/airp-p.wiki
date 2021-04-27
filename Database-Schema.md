@@ -34,6 +34,15 @@
 * `homeAirportId` references `airports` table
 * `UsersId` references `users` table
 
+## `aircraft_images`
+
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| aircraftId  | integer   | not null              |   |   |
+| imageUrl    | string    | not null, unique      |   |   |
+* `aircraftId` references `aircraft` table
+
 ## `airports`
 
 | column name | data type | details               |   |   |

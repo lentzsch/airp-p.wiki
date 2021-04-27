@@ -63,7 +63,7 @@
 | userId      | int       | not null              |   |   |
 | aircraftId  | int       | not null              |   |   |
 * `userId` references `users` table
-* `aircraftId references `aircraft` table
+* `aircraftId` references `aircraft` table
 
 ## `user_certifications`
 

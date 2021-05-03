@@ -6,6 +6,10 @@ Welcome to AirPlane&Pilot! Let's face it, owing an aircraft is expensive, and fl
 
 Schema of the PostgresSQL database.
 
-## Current and Future MVPS
+## Current MVPs and Future Features
 
-List of the current and planned features of the site 
+List of the current and planned features of the site.
+
+## API Documentation
+
+List of API routes.
